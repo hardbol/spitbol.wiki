@@ -1,3 +1,5 @@
+Source for all things Unicode: http://unicode.org
+
 Here are some links to blog posts such on the sad state of current support for Unicode:
 
 http://golem.ph.utexas.edu/~distler/blog/archives/002539.html
