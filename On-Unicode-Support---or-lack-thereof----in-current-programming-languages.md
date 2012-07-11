@@ -1,5 +1,7 @@
 Source for all things Unicode: http://unicode.org
 
+On availability of latest V6.1  Unicode Core Specification: http://unicode-inc.blogspot.com/2012/05/unicode-61-paperback-available.html
+
 Here are some links to blog posts such on the sad state of current support for Unicode:
 
 http://golem.ph.utexas.edu/~distler/blog/archives/002539.html
