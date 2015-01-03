@@ -1,3 +1,9 @@
+From dave:
+
+Please try the latest and greatest, V15.05, released 2 January 2015. See bit.ly/1tHOQCi for more details (There is also new page Release-Notes in the wiki with the same information.
+
+thanks
+
 From the inbox:
 
 Dave, I hate to be the bearer of bad news, but I think I have found a minor bug (probably mostly cosmetic) in the version of Spitbol for Linux that you recently posted.
