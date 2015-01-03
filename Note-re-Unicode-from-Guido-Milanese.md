@@ -1,3 +1,11 @@
+From Dave:
+
+Thanks for the note. There were several reports of problems with Unicode suport, so I have removed it in Version 15.01 (released 2 January 2015).
+
+dave
+
+
+
 From my inbox:
 
 Sorry for being such a nuisance, but I think I found out the offending line in the code I sent yesterday.
