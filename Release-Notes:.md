@@ -12,7 +12,7 @@ To use git to work with the project files, use:
 
 $ git clone http://github.com/hardbol/spitbol
 
-If you just want to use the system, then select "Download ZIP" from the project home page,and extract the files from that.
+If you just want to use the system, then select "Download ZIP" from the project home page, and extract the files from that.
 
 The binaries for 32-bit and 64-bit versions can be found in ./bin/spitbol.m32 and ./bin/spitbol.m64, respectively.
 
@@ -20,9 +20,9 @@ This 64-bit version is built by default, as 32-bit processors are no longer wide
 
 Three tools are needed to build Spitbol:
 
-A C compiler
-A C runtime library
-An assembler
+* A C compiler
+* A C runtime library
+* An assembler
 
 
 
@@ -35,7 +35,7 @@ version and/or to use gcc, use makefile.gcc.
 
 This version rescinds the support for Unicode added in version 13.05. (This caused enough problems that it was deemed best to abandon this experiment.)
 
-Known problems
+Known problems:
 
 
 The SAVE function doesn't work. (This loss of function occurred  whilst adding 64-bit support).
